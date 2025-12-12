@@ -1,0 +1,374 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\controllers\\contratoempleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\controllers\\contratoempleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\controllers\\consultascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\controllers\\consultascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\dtos\\contratoactualizarsalariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\dtos\\contratoactualizarsalariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\contratoempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\contratoempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\salarioempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\salarioempleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\puesto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\puesto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\dtos\\contratoeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\dtos\\contratoeditardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\dtos\\contratoinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\dtos\\contratoinsertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\tipocontrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\tipocontrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\middleware\\jwtusermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\middleware\\jwtusermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\subdireccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\subdireccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\models\\unidadorganizacional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\models\\unidadorganizacional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|m:\\sebastian zamora\\desktop\\prueba_gs1\\seccion3\\apiprubatecnica\\apiprubatecnica\\dtos\\loginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136D3275-49F7-4541-BB30-35036783CEAD}|ApiPrubaTecnica\\ApiPrubaTecnica.csproj|solutionrelative:apiprubatecnica\\dtos\\loginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsultasController.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Controllers\\ConsultasController.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Controllers\\ConsultasController.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Controllers\\ConsultasController.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Controllers\\ConsultasController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:56:21.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContratoActualizarSalarioDTO.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\ContratoActualizarSalarioDTO.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\DTOs\\ContratoActualizarSalarioDTO.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\ContratoActualizarSalarioDTO.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\DTOs\\ContratoActualizarSalarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:38:38.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Departamento.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Departamento.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\Departamento.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Departamento.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\Departamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:15:13.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Empleado.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\Empleado.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Empleado.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T19:10:03.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Puesto.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Puesto.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\Puesto.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Puesto.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\Puesto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:04:29.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContratoEmpleadoController.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Controllers\\ContratoEmpleadoController.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Controllers\\ContratoEmpleadoController.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Controllers\\ContratoEmpleadoController.cs*",
+              "RelativeToolTip": "ApiPrubaTecnica\\Controllers\\ContratoEmpleadoController.cs*",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAiwMcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:34:52.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalarioEmpleado.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\SalarioEmpleado.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\SalarioEmpleado.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\SalarioEmpleado.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\SalarioEmpleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:04:30.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContratoEmpleado.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\ContratoEmpleado.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\ContratoEmpleado.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\ContratoEmpleado.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\ContratoEmpleado.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:00:15.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Controllers\\AuthController.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:55:52.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContratoEditarDTO.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\ContratoEditarDTO.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\DTOs\\ContratoEditarDTO.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\ContratoEditarDTO.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\DTOs\\ContratoEditarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:31:51.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContratoInsertDTO.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\ContratoInsertDTO.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\DTOs\\ContratoInsertDTO.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\ContratoInsertDTO.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\DTOs\\ContratoInsertDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:41:17.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TipoContrato.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\TipoContrato.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\TipoContrato.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\TipoContrato.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\TipoContrato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:04:31.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Program.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Program.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Program.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:56:40.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Subdireccion.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Subdireccion.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\Subdireccion.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\Subdireccion.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\Subdireccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:04:31.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtUserMiddleware.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Middleware\\JwtUserMiddleware.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Middleware\\JwtUserMiddleware.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Middleware\\JwtUserMiddleware.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Middleware\\JwtUserMiddleware.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T00:38:31.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\appsettings.json",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\appsettings.json",
+              "RelativeToolTip": "ApiPrubaTecnica\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T22:06:09.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UnidadOrganizacional.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\UnidadOrganizacional.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Models\\UnidadOrganizacional.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Models\\UnidadOrganizacional.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Models\\UnidadOrganizacional.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:04:32.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Data\\DbContext.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Data\\DbContext.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Data\\DbContext.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Data\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:36:40.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\Services\\JwtService.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\Services\\JwtService.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:49:03.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginUser.cs",
+              "DocumentMoniker": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\LoginUser.cs",
+              "RelativeDocumentMoniker": "ApiPrubaTecnica\\DTOs\\LoginUser.cs",
+              "ToolTip": "M:\\Sebastian Zamora\\Desktop\\prueba_gs1\\seccion3\\ApiPrubaTecnica\\ApiPrubaTecnica\\DTOs\\LoginUser.cs",
+              "RelativeToolTip": "ApiPrubaTecnica\\DTOs\\LoginUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:43:58.336Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 108,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
